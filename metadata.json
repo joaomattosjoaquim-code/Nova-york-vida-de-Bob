@@ -1,0 +1,6 @@
+{
+  "name": "Nova York: Vida de Bob",
+  "description": "Jogo 3D de mundo aberto em Nova York com Bob: trabalhe na cidade, roube e colecione carros, fuja da polícia e escolha gráficos Mínimo, Médio (Intel HD 620 / GT 730) ou Máximo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

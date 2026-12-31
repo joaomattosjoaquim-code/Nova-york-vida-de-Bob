@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    font-family: 'Barlow', system-ui, -apple-system, sans-serif;
+    --ny-ink: #0a0a0c;
+    --ny-asphalt: #121316;
+    --ny-plate: #191b1f;
+    --ny-paper: #f3ede2;
+    --ny-cab: #facc15;
+    --ny-cab-deep: #eab308;
+    --ny-subway: #00933c;
+    --ny-fdny: #e11d2e;
+    --ny-nypd: #2563eb;
+  }
+
+  body {
+    margin: 0;
+    background-color: #0a0a0c;
+    color: #f3ede2;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+    overflow: hidden;
+  }
+
+  canvas {
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: 'Barlow Condensed', 'Barlow', sans-serif;
+  letter-spacing: 0.015em;
+}
+
+.font-mono-nums {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature handcrafted print / NYC street-sign utilities */
+.ny-panel {
+  background-color: #131417;
+  border: 2px solid #09090b;
+  box-shadow: 5px 5px 0 #050506;
+  border-radius: 3px;
+}
+
+.ny-panel-sm {
+  background-color: rgba(16, 17, 20, 0.93);
+  border: 2px solid #09090b;
+  box-shadow: 3px 3px 0 #050506;
+  border-radius: 2px;
+}
+
+.ny-btn-cab {
+  background-color: #facc15;
+  color: #0a0a0c;
+  border: 2px solid #09090b;
+  box-shadow: 3px 3px 0 #09090b;
+  border-radius: 2px;
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease, box-shadow 120ms ease;
+}
+
+.ny-btn-cab:hover:not(:disabled) {
+  background-color: #fde047;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 #09090b;
+}
+
+.ny-btn-cab:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 #09090b;
+}
+
+.ny-btn-ink {
+  background-color: #1d1f24;
+  color: #f3ede2;
+  border: 2px solid #09090b;
+  box-shadow: 3px 3px 0 #09090b;
+  border-radius: 2px;
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease, border-color 120ms ease, box-shadow 120ms ease;
+}
+
+.ny-btn-ink:hover:not(:disabled) {
+  background-color: #272a31;
+  border-color: #facc15;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 #09090b;
+}
+
+.ny-btn-ink:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 #09090b;
+}
+
+.ny-checker-bar {
+  height: 5px;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #facc15 0px,
+    #facc15 10px,
+    #09090b 10px,
+    #09090b 20px
+  );
+}
+
+.ny-text-stroke {
+  text-shadow:
+    -1.5px -1.5px 0 #050506,
+     1.5px -1.5px 0 #050506,
+    -1.5px  1.5px 0 #050506,
+     1.5px  1.5px 0 #050506,
+     0px    3px   0 #050506;
+}
+
+.ny-text-shadow-hard {
+  text-shadow: 2px 2px 0 #050506, 0 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.ny-keycap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1px 6px;
+  background-color: #16171b;
+  border: 1.5px solid #40444f;
+  border-bottom-width: 3px;
+  border-radius: 3px;
+  color: #facc15;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+@keyframes ny-dispatch-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ny-dispatch-in {
+  animation: ny-dispatch-in 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

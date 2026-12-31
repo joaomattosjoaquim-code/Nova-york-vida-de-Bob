@@ -1,0 +1,23 @@
+====================================================
+   NOVA YORK: VIDA DE BOB - ORGANIZACAO DOS ARQUIVOS
+====================================================
+
+COMO JOGAR (JEITO MAIS FACIL):
+  1. De clique duplo em:  JOGAR_OFFLINE.bat
+     (fica na pasta principal do jogo)
+  2. Na primeira vez ele instala tudo automaticamente,
+     cria o atalho com a capinha na Area de Trabalho
+     e abre a janela do jogo com a tela de abertura!
+
+ARQUIVOS ORGANIZADOS NA PASTA "launcher":
+  - capa-nova-york-vida-de-bob.jpg   Capinha oficial do jogo
+  - icone-jogo.ico                   Icone do executador e atalho
+  - splash.html                      Tela de abertura com a capinha
+  - CRIAR_ATALHO_AREA_DE_TRABALHO.bat Cria o atalho no Desktop
+  - ABRIR_NO_NAVEGADOR.bat           Opcao alternativa no navegador
+
+PASTAS PRINCIPAIS DO JOGO (NAO MOVA):
+  - src/         Codigo do jogo 3D, carros, missoes e telas
+  - public/      Icones do aplicativo, capinha e arquivos web
+  - electron/    Motor da janela propria com FPS liberado
+  - dist/        Versao pronta para jogar offline (gerada no build)

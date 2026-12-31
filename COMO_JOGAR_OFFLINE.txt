@@ -1,0 +1,24 @@
+====================================================
+     NOVA YORK: VIDA DE BOB - COMO JOGAR OFFLINE
+====================================================
+
+1. Baixe a pasta completa do projeto (ZIP ou GitHub) e extraia
+   em um lugar facil no seu computador (ex.: Documentos\NovaYorkBob).
+2. Se ainda nao tiver, instale o Node.js (versao LTS):
+   https://nodejs.org
+3. De clique duplo em:
+      JOGAR_OFFLINE.bat
+
+O QUE ACONTECE AUTOMATICAMENTE:
+- Na primeira vez, prepara o jogo offline e baixa a janela propria.
+- Cria um atalho bonito na sua Area de Trabalho chamado
+  "Nova York - Vida de Bob" usando a capinha oficial como icone.
+- Abre uma tela de abertura com a capinha do jogo e depois inicia
+  a cidade em janela cheia com FPS liberado (sem trava de 60 FPS).
+
+OUTRAS OPCOES NA PASTA "launcher\":
+- CRIAR_ATALHO_AREA_DE_TRABALHO.bat  (recria o atalho se apagar)
+- ABRIR_NO_NAVEGADOR.bat             (abre no Chrome/Edge)
+- capa-nova-york-vida-de-bob.jpg     (imagem da capinha)
+- icone-jogo.ico                     (icone oficial do jogo)
+- LEIA_ME.txt                        (mapa das pastas do projeto)
